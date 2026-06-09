@@ -50,7 +50,7 @@ DefInjected ("инъенкции") - это файлы в формате xml, в
 <Stockpiles.label>Склады</Stockpiles.label>
 ```
 
-Чтобы осуществить инъекцию, игра будет искать деф с типом `ConceptDef` и названием `Stockpiles`. Он есть в файле `~Data\Core\Defs\Tutor\Concepts_NotedSelfshow.xml` и представляет собой такую структуру:
+Чтобы осуществить инъекцию, игра будет искать деф с типом `ConceptDef` и названием `Stockpiles`. Он есть в файле `.Data\Core\Defs\Tutor\Concepts_NotedSelfshow.xml` и представляет собой такую структуру:
 
 ```
   <ConceptDef>

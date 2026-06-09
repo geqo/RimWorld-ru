@@ -1,8 +1,8 @@
 ---
 name: Source code and data are read-only
 globs:
-  - "~Decompiled/**/*"
-  - "~Data/**/*"
+  - ".Decompiled/**/*"
+  - ".Data/**/*"
 ---
 
 Эти файлы — только для чтения. Не предлагай в них изменений
