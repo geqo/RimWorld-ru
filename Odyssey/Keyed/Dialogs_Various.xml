@@ -33,7 +33,7 @@
   <!-- EN: Force visitors to leave -->
   <GravshipForceVisitorsToLeaveLabel>Попросить гостей уйти</GravshipForceVisitorsToLeaveLabel>
   <!-- EN: Wait for all visitors to leave the gravship before launching. This won’t affect enemies, prisoners, or downed visitors. -->
-  <GravshipForceVisitorsToLeaveTooltip>Подождать, пока все гости покинут гравикорабль перед запуском. Это не касается врагов, пленников и обездвиженных гостей.</GravshipForceVisitorsToLeaveTooltip>
+  <GravshipForceVisitorsToLeaveTooltip>Перед запуском подождать, пока все гости покинут гравикорабль. Действие не распространяется на врагов, пленников и обездвиженных гостей.</GravshipForceVisitorsToLeaveTooltip>
   <!-- EN: Board colony animals -->
   <GravshipBoardColonyAnimalsLabel>Взять животных</GravshipBoardColonyAnimalsLabel>
   <!-- EN: Order all colony animals to board the gravship. The gravship won’t launch until they are aboard. -->
